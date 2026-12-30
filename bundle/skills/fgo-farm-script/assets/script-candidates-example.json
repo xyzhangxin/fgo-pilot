@@ -1,0 +1,48 @@
+{
+  "schema": "fgp.candidates.v1",
+  "context": {
+    "region": "CN",
+    "quest_id": "待核",
+    "phase": "待核",
+    "difficulty": "待核",
+    "mechanism_fingerprint": "待核",
+    "team_fingerprint": "待核",
+    "ce_fingerprint": "待核",
+    "support_policy": "待核",
+    "device_stream_profile": "待核",
+    "game_speed": "待核",
+    "resource_policy": "待核",
+    "boundary": "support_list",
+    "turn_goal": 1
+  },
+  "candidates": [
+    {
+      "id": "candidate-placeholder",
+      "version": "待核",
+      "context": {
+        "region": "CN",
+        "quest_id": "待核",
+        "phase": "待核",
+        "difficulty": "待核",
+        "mechanism_fingerprint": "待核",
+        "team_fingerprint": "待核",
+        "ce_fingerprint": "待核",
+        "support_policy": "待核",
+        "device_stream_profile": "待核",
+        "game_speed": "待核",
+        "resource_policy": "待核",
+        "boundary": "support_list",
+        "turn_goal": 1
+      },
+      "script": {
+        "path": "REPLACE.py",
+        "sha256": "待实际计算"
+      },
+      "config": {
+        "path": "REPLACE.json",
+        "sha256": "待实际计算"
+      },
+      "attempts": []
+    }
+  ]
+}

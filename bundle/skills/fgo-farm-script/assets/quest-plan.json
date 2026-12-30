@@ -1,0 +1,53 @@
+{
+  "quest": "样例：替换为实际关卡及难度",
+  "ap_per_run": 40,
+  "max_runs": 1,
+  "refill": "none",
+  "turn_goal": 1,
+  "party": [
+    "自有主输出",
+    "自有辅助",
+    "助战副输出"
+  ],
+  "support": {
+    "name": "待核助战",
+    "min_np_level": 3,
+    "ce": "待核助战礼装"
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "skills": [
+        {
+          "actor": "自有辅助",
+          "skill": 3,
+          "target": "全体"
+        },
+        {
+          "actor": "自有主输出",
+          "skill": 3,
+          "target": "自己"
+        }
+      ],
+      "nps": [
+        {
+          "actor": "助战副输出",
+          "minimum_np": 100
+        },
+        {
+          "actor": "自有主输出",
+          "minimum_np": 100
+        }
+      ],
+      "card_rule": "submit_only",
+      "on_miss": "stop"
+    }
+  ],
+  "settlement": [
+    "bond",
+    "xp",
+    "loot",
+    "repeat_or_exit"
+  ]
+}
+

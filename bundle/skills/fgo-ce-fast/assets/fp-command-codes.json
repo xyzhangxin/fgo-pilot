@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "source": "https://apps.atlasacademy.io/db/JP/command-codes",
+  "scope": "Friendship Summon regular command codes; metadata only, live CN lock and equipped status must be checked",
+  "codes": [
+    {
+      "collection_id": 1,
+      "atlas_name": "Code: Mortal",
+      "stars": 1,
+      "visual_template": "unverified"
+    },
+    {
+      "collection_id": 2,
+      "atlas_name": "Code: Brute",
+      "stars": 1,
+      "visual_template": "unverified"
+    },
+    {
+      "collection_id": 3,
+      "atlas_name": "Code: Corpse",
+      "stars": 1,
+      "visual_template": "unverified"
+    },
+    {
+      "collection_id": 4,
+      "atlas_name": "Code: Evil",
+      "stars": 1,
+      "visual_template": "unverified"
+    },
+    {
+      "collection_id": 5,
+      "atlas_name": "Code: Nimbus",
+      "stars": 1,
+      "visual_template": "unverified"
+    },
+    {
+      "collection_id": 6,
+      "atlas_name": "Code: Bless",
+      "stars": 2,
+      "visual_template": "unverified"
+    },
+    {
+      "collection_id": 7,
+      "atlas_name": "Code: Glitter",
+      "stars": 2,
+      "visual_template": "unverified"
+    },
+    {
+      "collection_id": 8,
+      "atlas_name": "Code: Burst",
+      "stars": 2,
+      "visual_template": "unverified"
+    },
+    {
+      "collection_id": 9,
+      "atlas_name": "Code: Focus",
+      "stars": 2,
+      "visual_template": "unverified"
+    },
+    {
+      "collection_id": 10,
+      "atlas_name": "Code: Cure",
+      "stars": 2,
+      "visual_template": "unverified"
+    }
+  ]
+}

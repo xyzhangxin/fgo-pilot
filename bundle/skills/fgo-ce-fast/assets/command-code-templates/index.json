@@ -1,0 +1,40 @@
+{
+  "viewport": [
+    720,
+    332
+  ],
+  "templates": [
+    {
+      "visual_key": "green-spiral",
+      "stars": 2,
+      "grid": "green-spiral-grid.png",
+      "modal": "green-spiral-modal.png",
+      "collection_id": null,
+      "role": "visual reference only, not authorization"
+    },
+    {
+      "visual_key": "gold-sun",
+      "stars": 2,
+      "grid": "gold-sun-grid.png",
+      "modal": "gold-sun-modal.png",
+      "collection_id": null,
+      "role": "visual reference only, not authorization"
+    },
+    {
+      "visual_key": "red-sun",
+      "stars": 1,
+      "grid": "red-sun-grid.png",
+      "modal": "red-sun-modal.png",
+      "collection_id": null,
+      "role": "visual reference only, not authorization"
+    },
+    {
+      "visual_key": "red-ring",
+      "stars": 1,
+      "grid": "red-ring-grid.png",
+      "modal": "red-ring-modal.png",
+      "collection_id": null,
+      "role": "visual reference only, not authorization"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "max_runs": 1,
+  "apple": {
+    "kind": "none",
+    "cap": 0
+  },
+  "support": {
+    "name": "录入实际助战",
+    "min_np": 3,
+    "ce": "录入要求的礼装",
+    "max_refreshes": 2
+  },
+  "turns": [
+    {
+      "turn": 1,
+      "actions": [
+        {
+          "type": "skill",
+          "slot": 2,
+          "number": 3,
+          "target": "none"
+        },
+        {
+          "type": "skill",
+          "slot": 1,
+          "number": 1,
+          "target": 1
+        },
+        {
+          "type": "swap",
+          "number": 3,
+          "front": 2,
+          "back": 4
+        },
+        {
+          "type": "master",
+          "number": 1,
+          "target": "none"
+        }
+      ],
+      "np": [
+        3,
+        2
+      ],
+      "fillers": [
+        1
+      ]
+    }
+  ]
+}
+

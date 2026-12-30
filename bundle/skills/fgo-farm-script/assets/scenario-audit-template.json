@@ -1,0 +1,109 @@
+{
+  "features": {
+    "enemy_targeting": null,
+    "special_choice": null,
+    "lineup_change": null,
+    "command_spell": null,
+    "raid": null,
+    "face_cards": null,
+    "card_shuffle": null,
+    "drop_limits": null,
+    "apple": null,
+    "ap_wait": null
+  },
+  "scenarios": {
+    "quest_entry": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "party_identity": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "support_selection": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "skill_targeting": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "enemy_targeting": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "special_skill_choice": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "forced_lineup_change": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "mystic_code": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "command_spell": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "wave_transition": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "single_wave_raid": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "np_and_cards": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "face_cards": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "card_shuffle": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "early_or_extra_turn": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "result_exceptions": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "repeat_and_stop": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "drops_limits": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "apple_receipt": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "ap_wait": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "network_and_interruption": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "capture_latency": {
+      "status": "unverified",
+      "evidence": ""
+    },
+    "completion_accounting": {
+      "status": "unverified",
+      "evidence": ""
+    }
+  }
+}
+

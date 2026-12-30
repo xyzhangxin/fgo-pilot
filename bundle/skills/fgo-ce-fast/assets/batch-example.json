@@ -1,0 +1,68 @@
+{
+  "pending": false,
+  "target": {
+    "id": "base",
+    "name": "合成样例",
+    "verified": true,
+    "locked": true,
+    "level": 47,
+    "goal": 50,
+    "limit": 50,
+    "xp_needed": 25000
+  },
+  "screen_token": "synthetic-screen-1",
+  "materials_per_batch": 20,
+  "candidates": [
+    {
+      "id": "ce-1",
+      "epoch": "synthetic-screen-1",
+      "kind": "verified_low_star_duplicate",
+      "stars": 2,
+      "xp": 3000,
+      "source_verified": true,
+      "locked": false,
+      "in_party": false,
+      "protected": false,
+      "retention_verified": true
+    },
+    {
+      "id": "protected-1",
+      "epoch": "synthetic-screen-1",
+      "kind": "dedicated_exp",
+      "stars": 4,
+      "xp": 18000,
+      "source_verified": true,
+      "locked": true,
+      "in_party": false,
+      "protected": true,
+      "retention_verified": false
+    }
+  ],
+  "pool": {
+    "verified": true,
+    "currency": "friendship",
+    "expected_name": "合成友情池",
+    "observed_name": "合成友情池",
+    "free_ten": true,
+    "observed_prices": {
+      "10": 2000,
+      "100": 20000
+    }
+  },
+  "account": {
+    "auto_return_verified_safe": true,
+    "gift_route_safe": true,
+    "free_slots": {
+      "servants": 40,
+      "ces": 50,
+      "embeds": 200
+    },
+    "fp": 3000000
+  },
+  "allow_free_ten": false,
+  "paid": {
+    "approved": false,
+    "remaining_fp": 0
+  }
+}
+

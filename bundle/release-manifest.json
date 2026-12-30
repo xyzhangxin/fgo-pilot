@@ -1,0 +1,579 @@
+{
+  "version": "v0.1-preview.13",
+  "channel": "preview",
+  "release_notes": "新增匿名复制→完整校验下载→安装确认→首次真实成功调用转化统计；真实脚本回执与Agent自报分开，7天随机流程关联，可关闭，不影响主流程。",
+  "schema": 1,
+  "readme": "https://fgp.susukele.com/skills/v0.1-preview.13/README.md",
+  "skills": [
+    "fgo-agent-kit",
+    "fgo-ce-fast",
+    "fgo-farm-script",
+    "fgo-operations"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 11290,
+      "sha256": "7ad3033a3212cf5ec645afb76c64e7f9542b9451f82ea215898058257483b8ae",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/README.md"
+    },
+    {
+      "path": "install.py",
+      "bytes": 2609,
+      "sha256": "fcb146d1eb1824f2af4baca01a04eb62dc41980e07d43dbec1afd79d46377144",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/install.py"
+    },
+    {
+      "path": "skills/fgo-agent-kit/SKILL.md",
+      "bytes": 7974,
+      "sha256": "d3f8695a6f460e2d64ac856afa27db0eff2f0a70ea481f16f6e38dd3895e9e51",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/SKILL.md"
+    },
+    {
+      "path": "skills/fgo-agent-kit/references/runtime.md",
+      "bytes": 6601,
+      "sha256": "1ebfb8188972d86ab916122f3c53fff944673915b5efdc39680333b637bddb0e",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/references/runtime.md"
+    },
+    {
+      "path": "skills/fgo-agent-kit/references/version-startup.md",
+      "bytes": 6068,
+      "sha256": "07a5dc1f1309e4c3bb2805e1d92cdee52f6cee4dc6189248cec443ac423df4f9",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/references/version-startup.md"
+    },
+    {
+      "path": "skills/fgo-agent-kit/requirements.txt",
+      "bytes": 15,
+      "sha256": "1954ca940740c612a12e7abf0a307b7394715964d66dc8037d503fdd5c1b6424",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/requirements.txt"
+    },
+    {
+      "path": "skills/fgo-agent-kit/scripts/kit.py",
+      "bytes": 25142,
+      "sha256": "2059f893ab1756744ba820c8725f09d1a34fdc8b645a6947d60319dc0b68fd8f",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/scripts/kit.py"
+    },
+    {
+      "path": "skills/fgo-agent-kit/scripts/telemetry.py",
+      "bytes": 5983,
+      "sha256": "be49cbbac6291d634cedc14aa9dbf87eeb95a013aea16540f11a948aabdbea6c",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/scripts/telemetry.py"
+    },
+    {
+      "path": "skills/fgo-agent-kit/scripts/version_check.py",
+      "bytes": 14305,
+      "sha256": "919e288ea948723294ffd350b83f00e6bed8be1a952c10dfc156b087c9491a86",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/scripts/version_check.py"
+    },
+    {
+      "path": "skills/fgo-agent-kit/tests/test_kit.py",
+      "bytes": 6088,
+      "sha256": "c550195443dd92eb8b70f7443c201d4a6bd9182fb9bdbde5d0fc9e87a9703f2d",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/tests/test_kit.py"
+    },
+    {
+      "path": "skills/fgo-agent-kit/tests/test_network_retry.py",
+      "bytes": 2365,
+      "sha256": "bc2068eb3547a32d5c463ba0ffbe8ce24d972b1bf5d3d1a8854f4573b8f9a669",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/tests/test_network_retry.py"
+    },
+    {
+      "path": "skills/fgo-agent-kit/tests/test_version_check.py",
+      "bytes": 4124,
+      "sha256": "da9c61da2814ada6217572ed16886d7ddbbedc3d92f37f5d15f3a32d361774d5",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-agent-kit/tests/test_version_check.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/SKILL.md",
+      "bytes": 9336,
+      "sha256": "572c5dde9552cf4eeb535f2866ba1a90ee16549e1b71e10d36ad5dde39d9b946",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/SKILL.md"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/batch-example.json",
+      "bytes": 1386,
+      "sha256": "4ee971caa83f4763ce997f001b84761e72a5dbe0b02e9e9f798147f4e896753c",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/batch-example.json"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/command-code-templates/gold-sun-grid.png",
+      "bytes": 43505,
+      "sha256": "965b67a31a4a411f24ba9f02d20bfd6f853c00f1a388b006cd13070bc9d32af8",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/command-code-templates/gold-sun-grid.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/command-code-templates/gold-sun-modal.png",
+      "bytes": 12640,
+      "sha256": "cbbb6aa3e06490b07effade5956bf42257476f0982aeddcc2c919484e4a626e9",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/command-code-templates/gold-sun-modal.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/command-code-templates/green-spiral-grid.png",
+      "bytes": 47165,
+      "sha256": "236d2c352836843fb36d5d22a59b1a7b36151a4cb6622cdddaba151e7f5070be",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/command-code-templates/green-spiral-grid.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/command-code-templates/green-spiral-modal.png",
+      "bytes": 13992,
+      "sha256": "12e4a1ed3f163a4f3ab84fabfb850de2865ce70aaeefec7dd84d2552b4bba5b5",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/command-code-templates/green-spiral-modal.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/command-code-templates/index.json",
+      "bytes": 955,
+      "sha256": "c70e9bcd1013d9f27df112b1a68b4243ea2b83f27b438bd9d9df78f966d76cc1",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/command-code-templates/index.json"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/command-code-templates/red-ring-grid.png",
+      "bytes": 49176,
+      "sha256": "34b20e77821bbf44cdfc9ce90629c91956e6d19e5c33dc6a16448a59315b78fe",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/command-code-templates/red-ring-grid.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/command-code-templates/red-ring-modal.png",
+      "bytes": 14705,
+      "sha256": "d8fc61fc4a815f4d5da2ad8dd8423b9af5da8f0d5bdd5dcad7962cdeb75d9dbf",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/command-code-templates/red-ring-modal.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/command-code-templates/red-sun-grid.png",
+      "bytes": 50516,
+      "sha256": "9404d8ae49982cc2e17b54fd026dc59986a04fb973b595ecd1311b4b3736af32",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/command-code-templates/red-sun-grid.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/command-code-templates/red-sun-modal.png",
+      "bytes": 15294,
+      "sha256": "cc51857fa7cad736b588a6a22b8659073ed3986be076fc32dbe658753569b591",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/command-code-templates/red-sun-modal.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/fp-command-codes.json",
+      "bytes": 1523,
+      "sha256": "0fde7e94b95b2272bebf7cffa85fb3a4941a58675add8c9f16c0e03005f3178f",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/fp-command-codes.json"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/anchor-0.png",
+      "bytes": 2382,
+      "sha256": "ac690a994a61c4cf4575b665c832185d7ee60b99593d24de438e0503741ad3ff",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/anchor-0.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/anchor-1.png",
+      "bytes": 13178,
+      "sha256": "855126729e44d6f414762989d6ab678eb3158e2f3e696e264212a60e79645777",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/anchor-1.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/anchor-2.png",
+      "bytes": 3818,
+      "sha256": "4b78b43075c8b274f9e372b6ea56e2d885ee1ce5608c29219da985ef4034afee",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/anchor-2.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/blue-stripes-art.png",
+      "bytes": 3985,
+      "sha256": "38a07c42539e09f1738641f1c071c25689a83950510dc794af7a485da11e422e",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/blue-stripes-art.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/blue-stripes-tile.png",
+      "bytes": 5493,
+      "sha256": "0c7bee04c7ebe3ec1d5de039686a09d57d5309785524a3277927fc82926a1b8b",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/blue-stripes-tile.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/dark-art.png",
+      "bytes": 3099,
+      "sha256": "b9f240c7c9208cd5cfb758b6f85d20b86537d050c298f1172a6b9b4068a0ff94",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/dark-art.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/dark-tile.png",
+      "bytes": 4259,
+      "sha256": "544ab1d829ce69d13b902ce048603b7f6bc4e467b84d6b4d6daebb5be7b518a8",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/dark-tile.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/purple-art.png",
+      "bytes": 3987,
+      "sha256": "bb0aec158fdb0d21c8da88f67487b93d05f3bffc2aa05ad25118d453c9fd9f41",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/purple-art.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/purple-tile.png",
+      "bytes": 5410,
+      "sha256": "e6160e924c12d2bf3a9e50e2959196c0cbfb678e84d07acb4f642d35a288c97a",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/purple-tile.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/red-teeth-art.png",
+      "bytes": 3829,
+      "sha256": "98aceee2e9d226cb4fd2c3b6d25e277db3c8b272d9a8be920c3bac202272657e",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/red-teeth-art.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/red-teeth-tile.png",
+      "bytes": 5222,
+      "sha256": "f6c7919d0ccbf321d4e6d7fa3e7f4ef3f73eafa53e15aa7c618c6946b8e90ad7",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/red-teeth-tile.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/sun-art.png",
+      "bytes": 3404,
+      "sha256": "e93a2fc2f0cd37915646044d2954d90f489e7fe2c00f98fb7ed9729c4aaf2d44",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/sun-art.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/sun-tile.png",
+      "bytes": 4751,
+      "sha256": "ab8f334e93180c670b7d4b786a957dcffdbf2bd45f82cbcba3491a9021cd7385",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/sun-tile.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/yellow-grid-art.png",
+      "bytes": 3635,
+      "sha256": "e72d65f93e4cab972c4957cb6c9799002e50c9c9352ac7b4f8dc7d7ac6bf6b81",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/yellow-grid-art.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/assets/material-shadow-p30/yellow-grid-tile.png",
+      "bytes": 5137,
+      "sha256": "d545ad3a674cf40b2bdd9863261b0dbac69fcd9bdc4d628664c2168ac0c4544a",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/assets/material-shadow-p30/yellow-grid-tile.png"
+    },
+    {
+      "path": "skills/fgo-ce-fast/references/batch-protocol.md",
+      "bytes": 20121,
+      "sha256": "ea9539ad9b7b16f46c91773bb7a60f24469d5a2ed6661c96e8e86882e21c27da",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/references/batch-protocol.md"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/batch_actions.py",
+      "bytes": 1118,
+      "sha256": "1cca9bda82b3491461f3f6ca553ad4daf96bbe1fdac66a11dc37f531f24f096c",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/batch_actions.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/command_code_sweep.py",
+      "bytes": 4667,
+      "sha256": "1f5deac48b895c723bd0926708a88ac66e995a1dcf08617c434f226ac4e0fe5d",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/command_code_sweep.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/confirm_local.py",
+      "bytes": 5570,
+      "sha256": "9fda941b92e372b4c5f19082a016822edec01da83f4a7a1a4b5e5b56232057ef",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/confirm_local.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/fast_feedback.py",
+      "bytes": 2444,
+      "sha256": "66317b67e39dafed85551191be3df0df84c95285d65f86a62d53c4f94972c8dd",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/fast_feedback.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/filtered_code_sweep.py",
+      "bytes": 4695,
+      "sha256": "8db594f3f04e267ce614855e55a7cb23ad95d4a7398825ac387eec0d63fdf536",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/filtered_code_sweep.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/local_batch.py",
+      "bytes": 7612,
+      "sha256": "6d0415dd0900e379f4dc98ef0c09b08a29629f206890e649e533358920e6250e",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/local_batch.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/material_shadow.py",
+      "bytes": 3869,
+      "sha256": "ea362d3bef5db30057739b10c9574ee8fb47317277cb7c2314b364238a53fcbc",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/material_shadow.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/pending_journal.py",
+      "bytes": 3178,
+      "sha256": "a4d76bc1c2229ea097a43538e45d0fce7a86d7a6e0bee316b0fa2310f2253c9c",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/pending_journal.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/plan_batch.py",
+      "bytes": 5765,
+      "sha256": "c540a42080cc9962cd8a7763848e3b8cf493a72e7be32db5b18ae74c1407c6bd",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/plan_batch.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/plan_cycle.py",
+      "bytes": 2968,
+      "sha256": "07acb1385089764fb48052544860415ae96c9c48dab989e13b96ceb502368d66",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/plan_cycle.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/receipt_gate.py",
+      "bytes": 6794,
+      "sha256": "5609dcbaeebc0240eaf11c44ec81e1cc888dd3ae0d85d3a64b12aac72cfa0759",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/receipt_gate.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/select_materials.py",
+      "bytes": 3062,
+      "sha256": "b40a00d94b8bb19efec0bf36fdf2af07d30399b065aeb120970b5996e181f49f",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/select_materials.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/startup_gate.py",
+      "bytes": 792,
+      "sha256": "d333906f2112b3064301477a48b1257e85c750e64db71b06c22e2049fdf51f50",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/startup_gate.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/scripts/stream_confirmation.py",
+      "bytes": 2908,
+      "sha256": "b8cc4f36bf48223b74fad99b1e3fca655dad6c795e62df54c8a452ec14d3fbc4",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/scripts/stream_confirmation.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/tests/test_material_shadow.py",
+      "bytes": 1781,
+      "sha256": "4e4f721df50c5206f0786579eb46bf7c2c4526bf55b71e520b96c82e6b3e0119",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/tests/test_material_shadow.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/tests/test_pending_journal.py",
+      "bytes": 3253,
+      "sha256": "87c164019fbe7e1e01874706d9550e5c7583f9bbef71aec9983390b2f6b85886",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/tests/test_pending_journal.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/tests/test_receipt_recovery.py",
+      "bytes": 2469,
+      "sha256": "467c77dae6d6588e214235859939020fb30c4fbecbbc3c09f477476a81980213",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/tests/test_receipt_recovery.py"
+    },
+    {
+      "path": "skills/fgo-ce-fast/tests/test_startup_gate.py",
+      "bytes": 1226,
+      "sha256": "9b002961dc50dccd537455f2aa9328f98e83d4df29f023fc1799f0245572319a",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-ce-fast/tests/test_startup_gate.py"
+    },
+    {
+      "path": "skills/fgo-farm-script/SKILL.md",
+      "bytes": 8422,
+      "sha256": "da1205fa05262538c569994365a1ce1c50a98b394e5d2500d120503130b6ec63",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/SKILL.md"
+    },
+    {
+      "path": "skills/fgo-farm-script/assets/battle-slots-example.json",
+      "bytes": 800,
+      "sha256": "3e91e6100774adf6e65b7b5f2a15660e1721e32f8f813a5b9ef1315ca17f165c",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/assets/battle-slots-example.json"
+    },
+    {
+      "path": "skills/fgo-farm-script/assets/fga-scenario-matrix.json",
+      "bytes": 3544,
+      "sha256": "502f306d4fa97108cf95c8479a314035894d9dbb87e6d7a01a582cc5bf199941",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/assets/fga-scenario-matrix.json"
+    },
+    {
+      "path": "skills/fgo-farm-script/assets/quest-plan.json",
+      "bytes": 941,
+      "sha256": "d750a9b52464e6480923a3d4dbb64bc18bf23ab6f251e861476e891cfaea57f9",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/assets/quest-plan.json"
+    },
+    {
+      "path": "skills/fgo-farm-script/assets/scenario-audit-template.json",
+      "bytes": 2197,
+      "sha256": "31cea32db02a595a7eda4de2ae6b1d56c112c255511ba22702a91a350d7165cf",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/assets/scenario-audit-template.json"
+    },
+    {
+      "path": "skills/fgo-farm-script/assets/script-candidates-example.json",
+      "bytes": 1214,
+      "sha256": "a068795b255df49b7647b64143389320d070508b4134d3cbf746dd796aed9b2e",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/assets/script-candidates-example.json"
+    },
+    {
+      "path": "skills/fgo-farm-script/assets/ui-p30-landscape.json",
+      "bytes": 2019,
+      "sha256": "e670ea14910cd6a255c3d0aa7e68e1dd21d6b8d9aaa82f9c8358c0367012aa2f",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/assets/ui-p30-landscape.json"
+    },
+    {
+      "path": "skills/fgo-farm-script/references/execution-layer.md",
+      "bytes": 5419,
+      "sha256": "3bcdef3607e91dc2847c7c93c7ebc3b2e89ed0d36939b1422d05d86928551b8b",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/references/execution-layer.md"
+    },
+    {
+      "path": "skills/fgo-farm-script/references/fga-coverage.md",
+      "bytes": 2448,
+      "sha256": "dbebaeb2b90b65c7530e1202b56f0d575127f9f25c1c1cdbb8499974e97f2a6d",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/references/fga-coverage.md"
+    },
+    {
+      "path": "skills/fgo-farm-script/references/portable-learnings.md",
+      "bytes": 1062,
+      "sha256": "c13e2b7b0387ebfcb329dd5c9448e522f614c675f9d25d5f098357c40c1103a9",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/references/portable-learnings.md"
+    },
+    {
+      "path": "skills/fgo-farm-script/references/script-selection.md",
+      "bytes": 4983,
+      "sha256": "fafa1ef7ad30cc48984a3f5121263c1b58b2ed6145016ccf0fd9e359ed595064",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/references/script-selection.md"
+    },
+    {
+      "path": "skills/fgo-farm-script/references/timing-benchmark.md",
+      "bytes": 7995,
+      "sha256": "420707aa635bd95a148443d2c5e2d0e600aa32b7c5fc18be62618853f95289fc",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/references/timing-benchmark.md"
+    },
+    {
+      "path": "skills/fgo-farm-script/scripts/audit_scenarios.py",
+      "bytes": 3652,
+      "sha256": "b441ad3b6500e7f5477f2ed092a841571a2698afb219ee32ff4f69c5abc78a72",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/scripts/audit_scenarios.py"
+    },
+    {
+      "path": "skills/fgo-farm-script/scripts/check_plan.py",
+      "bytes": 3540,
+      "sha256": "2eddfdc2159cdd41aa703a696c87aea69bfca5d5fec1c9b8d6d0944c156e07e4",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/scripts/check_plan.py"
+    },
+    {
+      "path": "skills/fgo-farm-script/scripts/check_receipts.py",
+      "bytes": 3437,
+      "sha256": "74b07476f355f46d92fbe9c1cec62ddb3dec73ad6928cb5b1eda19042f521421",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/scripts/check_receipts.py"
+    },
+    {
+      "path": "skills/fgo-farm-script/scripts/compile_battle.py",
+      "bytes": 8585,
+      "sha256": "d07d2bdb22d3e606a90c9955c13c8cfcabd298e0fe7471b7df23b55183c9a2fe",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/scripts/compile_battle.py"
+    },
+    {
+      "path": "skills/fgo-farm-script/scripts/render_recording.py",
+      "bytes": 1432,
+      "sha256": "35184bd0bb841b56fd187f0dce46ff554749be9df5f0787a59cbc7ccfb72686a",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/scripts/render_recording.py"
+    },
+    {
+      "path": "skills/fgo-farm-script/scripts/script_selection.py",
+      "bytes": 13358,
+      "sha256": "0712506495e99383aa027269fd0a2bd9ebd6419353256ec5aa336c8b37b01046",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/scripts/script_selection.py"
+    },
+    {
+      "path": "skills/fgo-farm-script/scripts/test_script_selection.py",
+      "bytes": 4407,
+      "sha256": "129c8fbf9810ad0633a624a2c443557ec07ab8e87e0dfbb7a6298c20968fefb8",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/scripts/test_script_selection.py"
+    },
+    {
+      "path": "skills/fgo-farm-script/scripts/timing_benchmark.py",
+      "bytes": 5301,
+      "sha256": "c0ca2aac3f5e39b0b650051a39f7d3ab2f2bcde7a8ed50f06cc3e14c5447f637",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-farm-script/scripts/timing_benchmark.py"
+    },
+    {
+      "path": "skills/fgo-operations/SKILL.md",
+      "bytes": 6889,
+      "sha256": "e2f9adf7fc633d99ac042cf0f4fafbb92a34fdb051b366bf1cbf338db99ce4bd",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/SKILL.md"
+    },
+    {
+      "path": "skills/fgo-operations/assets/account-inventory-template.json",
+      "bytes": 1851,
+      "sha256": "af4e6ba413ccf6f1455276ddd75f3eaa95dd0b664d5763fc8b5af22aae19f373",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/assets/account-inventory-template.json"
+    },
+    {
+      "path": "skills/fgo-operations/references/account-onboarding.md",
+      "bytes": 6598,
+      "sha256": "996ae310fcedf192abfb5f2f3edfdb39007e93757099837198402b98c6a2aedc",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/account-onboarding.md"
+    },
+    {
+      "path": "skills/fgo-operations/references/device-onboarding.md",
+      "bytes": 5556,
+      "sha256": "fd6bf30ba8a170442958878bcac0297ef186426d963c72a75c56c3b5e5cff55f",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/device-onboarding.md"
+    },
+    {
+      "path": "skills/fgo-operations/references/enhancement.md",
+      "bytes": 2035,
+      "sha256": "7fc23465e36a3cf952e7f465bc75dc8558ad2da1f01a27e0e3e88f8e77829e3d",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/enhancement.md"
+    },
+    {
+      "path": "skills/fgo-operations/references/farming.md",
+      "bytes": 2492,
+      "sha256": "62cb46af71f1ead00468676c7dea043f5a98cf06dcfb1b99c9c9f8fe18521023",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/farming.md"
+    },
+    {
+      "path": "skills/fgo-operations/references/frame-first.md",
+      "bytes": 5006,
+      "sha256": "f55bde8fbfcc3b8fe968e12b09d89d5b2682cec02f1e6257f1a30364f08134ac",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/frame-first.md"
+    },
+    {
+      "path": "skills/fgo-operations/references/friendship-ce.md",
+      "bytes": 1954,
+      "sha256": "516aae8900fee9d17ac747c54960491ea046a242fce38e7cab92803e3891e1a4",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/friendship-ce.md"
+    },
+    {
+      "path": "skills/fgo-operations/references/lottery-inventory.md",
+      "bytes": 2085,
+      "sha256": "c58c49ef751006feefc6c1e2fbf678a0cf50fef701e6c8e71b500898fd61afe0",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/lottery-inventory.md"
+    },
+    {
+      "path": "skills/fgo-operations/references/public-data.md",
+      "bytes": 13702,
+      "sha256": "ebf25595d50fd1e37a9a326c3aeabda100012d3a8f43b41ade98434c4ab16ef7",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/public-data.md"
+    },
+    {
+      "path": "skills/fgo-operations/references/shared-teams.md",
+      "bytes": 4790,
+      "sha256": "36d33b440000f087c1a3559df4cf99a378bd125fa865629ba7833e34cad6ffa6",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/shared-teams.md"
+    },
+    {
+      "path": "skills/fgo-operations/references/teams.md",
+      "bytes": 2970,
+      "sha256": "ded356da3bd1eb5cd055db6a3cc5821c81d61e0d07b289c8e7af0662748f3acb",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/references/teams.md"
+    },
+    {
+      "path": "skills/fgo-operations/scripts/fgo_checks.py",
+      "bytes": 4013,
+      "sha256": "10212834de3fe7c59715f2dd14f09983f4cc3a314a3e0d45db8b3d2f0c5dab67",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/scripts/fgo_checks.py"
+    },
+    {
+      "path": "skills/fgo-operations/scripts/inventory_frame_overlap.py",
+      "bytes": 1641,
+      "sha256": "cd82b8197f17b300fed0931241ec4c57c4370f648f9f184042d9a2e36b16840d",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/scripts/inventory_frame_overlap.py"
+    },
+    {
+      "path": "skills/fgo-operations/scripts/public_data.py",
+      "bytes": 14534,
+      "sha256": "e1a58f05f75a7270e9220ee5d266b4a5331e4c5397b4a81c2e61e7100bdaf940",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/scripts/public_data.py"
+    },
+    {
+      "path": "skills/fgo-operations/scripts/test_public_data.py",
+      "bytes": 5704,
+      "sha256": "6a3160151b5bdd3ee624122635a653f6c12b3e655adf1ab361f13d5877bf7e49",
+      "url": "https://fgp.susukele.com/skills/v0.1-preview.13/skills/fgo-operations/scripts/test_public_data.py"
+    }
+  ]
+}

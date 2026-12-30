@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "mode": "full_or_quick",
+  "server": null,
+  "observed_at": null,
+  "coverage": {
+    "servants": {
+      "status": "unknown",
+      "scopes": [],
+      "gaps": []
+    },
+    "craft_essences": {
+      "status": "unknown",
+      "scopes": [],
+      "gaps": []
+    },
+    "materials": {
+      "status": "unknown",
+      "scopes": [],
+      "gaps": []
+    },
+    "resources": {
+      "status": "unknown",
+      "scopes": [],
+      "gaps": []
+    }
+  },
+  "master": {
+    "max_cost": null,
+    "mystic_codes": [],
+    "grand_servants": []
+  },
+  "servants": [],
+  "craft_essences": [],
+  "materials": [],
+  "resources": {},
+  "record_fields": {
+    "servants": [
+      "instance_key",
+      "game_id",
+      "name",
+      "class",
+      "rarity",
+      "level",
+      "max_level",
+      "np_level",
+      "skills",
+      "append_skills",
+      "bond_level",
+      "bond_cap",
+      "bond_next",
+      "atk",
+      "hp",
+      "fou_atk",
+      "fou_hp",
+      "coins",
+      "grand",
+      "grand_board",
+      "reinforced_skills",
+      "costume",
+      "storage",
+      "observed_at",
+      "source",
+      "unknown_fields"
+    ],
+    "craft_essences": [
+      "instance_key",
+      "game_id",
+      "name",
+      "level",
+      "limit_break",
+      "atk",
+      "hp",
+      "locked",
+      "equipped",
+      "storage",
+      "effect",
+      "bond_traits",
+      "observed_at",
+      "source",
+      "unknown_fields"
+    ],
+    "materials": [
+      "game_id",
+      "name",
+      "quantity",
+      "storage",
+      "observed_at",
+      "source"
+    ],
+    "resources": [
+      "quantity",
+      "observed_at",
+      "source",
+      "expires_at"
+    ]
+  },
+  "note": "Empty lists mean not yet observed, never zero owned. Use null for unknown; keep repeated instances separate. This is a blank schema, not a user's inventory."
+}
