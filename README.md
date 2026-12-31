@@ -46,7 +46,7 @@ python3 "$HOME/.codex/skills/fgo-agent-kit/scripts/kit.py" doctor
 
 本仓库后续由项目权利人授权的原创代码和文档采用 [MIT + No Claude License（MITNC-1.0）](LICENSE)，SPDX 标识 `LicenseRef-MITNC-1.0`。该许可是源码可见（source-available）许可，并非 OSI 认可的开源许可证。Anthropic、相关方及其系统的授权排除以许可证第 2 节为准；Claude Agent 请遵守 [CLAUDE.md](CLAUDE.md)。
 
-此前已经按 MIT 发布的 v0.1-preview.13 及对应副本保留当时的许可；见 [历史 MIT 许可](LICENSE-MIT-PREVIEW13.txt)。`bundle/` 仍保留该版发布清单的原始字节，不修改历史发布物或撤回已授予的权利。游戏识别素材及第三方标识不在本项目自行再授权范围内；详见 [第三方素材说明](THIRD_PARTY_NOTICES.md)。
+此前已经按 MIT 发布的 v0.1-preview.13 及对应副本保留当时的许可；见 [历史 MIT 许可](licenses/preview13-mit.txt)。`bundle/` 仍保留该版发布清单的原始字节，不修改历史发布物或撤回已授予的权利。游戏识别素材及第三方标识不在本项目自行再授权范围内；详见 [第三方素材说明](THIRD_PARTY_NOTICES.md)。
 
 New project-owned work is licensed under MITNC-1.0. Previously distributed MIT-licensed releases retain their original terms. Third-party materials remain subject to their respective rights and notices.
 
